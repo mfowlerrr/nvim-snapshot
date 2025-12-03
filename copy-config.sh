@@ -32,11 +32,11 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Source directories (in the same dir as the script)
 SRC_CONFIG="$SCRIPT_DIR/config-nvim"
-SRC_LOCAL="$SCRIPT_DIR/local-nvim"
+SRC_LOCALS=("local-start-nvim" "local-share-nvim" "local-state-nvim")
 
 # Target directories
 TARGET_CONFIG="$HOME/.config/nvim"
-TARGET_LOCAL="$HOME/.local/start/nvim"
+TARGET_LOCALS=("$HOME/.local/start/nvim" "$HOME/.local/share/nvim" "$HOME/.local/state/nvim")
 
 # Backup and copy for ~/.config/nvim
 if backup_dir "$TARGET_CONFIG"; then
@@ -45,12 +45,16 @@ if backup_dir "$TARGET_CONFIG"; then
     echo "Copied new nvim config to $TARGET_CONFIG"
 fi
 
-# Backup and copy for ~/.local/start/nvim
-if backup_dir "$TARGET_LOCAL"; then
-    mkdir -p "$TARGET_LOCAL"
-    cp -r "$SRC_LOCAL/"* "$TARGET_LOCAL/"
-    echo "Copied new nvim start config to $TARGET_LOCAL"
-fi
+# Backup and copy for local directories
+for i in "${!SRC_LOCALS[@]}"; do
+    SRC_DIR="$SCRIPT_DIR/${SRC_LOCALS[$i]}"
+    TARGET_DIR="${TARGET_LOCALS[$i]}"
+    
+    if backup_dir "$TARGET_DIR"; then
+        mkdir -p "$TARGET_DIR"
+        cp -r "$SRC_DIR/"* "$TARGET_DIR/"
+        echo "Copied new nvim local files from $SRC_DIR to $TARGET_DIR"
+    fi
+done
 
 echo "Done."
-

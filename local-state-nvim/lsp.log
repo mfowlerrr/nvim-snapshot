@@ -1,0 +1,7 @@
+[START][2025-12-04 00:30:09] LSP logging initiated
+[ERROR][2025-12-04 00:30:09] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 2 whilst attempting to cancel"
+[ERROR][2025-12-04 00:30:15] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 16 whilst attempting to cancel"
+[ERROR][2025-12-04 00:30:16] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 17 whilst attempting to cancel"
+[ERROR][2025-12-04 00:30:17] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 19 whilst attempting to cancel"
+[ERROR][2025-12-04 00:30:29] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 20 whilst attempting to cancel"
+[ERROR][2025-12-04 00:30:30] ...m/lsp/client.lua:620	"LSP[lua_ls]"	"Cannot find request with id 23 whilst attempting to cancel"

@@ -1,0 +1,118 @@
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=basedpyright) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=lua-language-server) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=ruff) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=rust-analyzer) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=typescript-language-server) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=angular-language-server) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=css-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=html-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=json-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=eslint-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=prettier) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:13 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=stylua) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:14 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=lua-language-server)
+[INFO  Thu  4 Dec 00:20:15 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=ruff)
+[INFO  Thu  4 Dec 00:20:16 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=rust-analyzer)
+[INFO  Thu  4 Dec 00:20:17 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=basedpyright)
+[INFO  Thu  4 Dec 00:20:17 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=typescript-language-server)
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=prettier) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=stylua) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=eslint-lsp) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=html-lsp) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=angular-language-server) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=css-lsp) error="Installation was aborted."
+[ERROR Thu  4 Dec 00:20:20 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Thu  4 Dec 00:20:20 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation failed for Package(name=json-lsp) error="Installation was aborted."
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=prettier) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=angular-language-server) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=css-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=html-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=json-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=eslint-lsp) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=stylua) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Thu  4 Dec 00:20:53 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=prettier)
+[ERROR Thu  4 Dec 00:20:54 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Thu  4 Dec 00:20:54 2025] ...zy/mason.nvim/lua/mason-core/installer/compiler/init.lua:190: Failed to download schemas Package(name=angular-language-server) spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[INFO  Thu  4 Dec 00:20:54 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=angular-language-server)
+[INFO  Thu  4 Dec 00:20:54 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=html-lsp)
+[INFO  Thu  4 Dec 00:20:54 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=css-lsp)
+[INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=stylua)
+[INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=json-lsp)
+[INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=eslint-lsp)
