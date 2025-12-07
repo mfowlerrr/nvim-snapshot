@@ -116,3 +116,33 @@
 [INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=stylua)
 [INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=json-lsp)
 [INFO  Thu  4 Dec 00:20:55 2025] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:86: Installation succeeded for Package(name=eslint-lsp)
+[ERROR Sun  7 Dec 13:05:20 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:20 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:05:20 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="gh", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:20 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:20 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:05:20 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:92: No provider implementation succeeded for github.get_latest_release
+[ERROR Sun  7 Dec 13:05:20 2025] ...im/lazy/mason.nvim/lua/mason-registry/sources/github.lua:145: Failed to install registry GitHubRegistrySource(repo=mason-org/mason-registry). "Failed to fetch latest registry version from GitHub API."
+[ERROR Sun  7 Dec 13:05:20 2025] ...l/share/nvim/lazy/mason.nvim/lua/mason-registry/init.lua:126: Failed to update registries. { "GitHubRegistrySource(repo=mason-org/mason-registry) failed to install: Failed to fetch latest registry version from GitHub API." }
+[ERROR Sun  7 Dec 13:05:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:05:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="gh", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:05:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:05:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:92: No provider implementation succeeded for github.get_latest_release
+[ERROR Sun  7 Dec 13:05:21 2025] ...im/lazy/mason.nvim/lua/mason-registry/sources/github.lua:145: Failed to install registry GitHubRegistrySource(repo=mason-org/mason-registry). "Failed to fetch latest registry version from GitHub API."
+[ERROR Sun  7 Dec 13:05:21 2025] ...l/share/nvim/lazy/mason.nvim/lua/mason-registry/init.lua:126: Failed to update registries. { "GitHubRegistrySource(repo=mason-org/mason-registry) failed to install: Failed to fetch latest registry version from GitHub API." }
+[ERROR Sun  7 Dec 13:16:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:16:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:16:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="gh", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:16:21 2025] ...al/share/nvim/lazy/mason.nvim/lua/mason-core/process.lua:226: Failed to spawn process. cmd="wget", err="ENOENT: no such file or directory"
+[ERROR Sun  7 Dec 13:16:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:81: Provider "github" "get_latest_release" failed: spawn: wget failed with exit code - and signal -. Could not find executable "wget" in PATH.
+
+[ERROR Sun  7 Dec 13:16:21 2025] .../share/nvim/lazy/mason.nvim/lua/mason-core/providers.lua:92: No provider implementation succeeded for github.get_latest_release
+[ERROR Sun  7 Dec 13:16:21 2025] ...im/lazy/mason.nvim/lua/mason-registry/sources/github.lua:145: Failed to install registry GitHubRegistrySource(repo=mason-org/mason-registry). "Failed to fetch latest registry version from GitHub API."
+[ERROR Sun  7 Dec 13:16:21 2025] ...l/share/nvim/lazy/mason.nvim/lua/mason-registry/init.lua:126: Failed to update registries. { "GitHubRegistrySource(repo=mason-org/mason-registry) failed to install: Failed to fetch latest registry version from GitHub API." }

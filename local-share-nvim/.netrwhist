@@ -1,4 +1,8 @@
 let g:netrw_dirhistmax  =10
-let g:netrw_dirhistcnt =2
-let g:netrw_dirhist_2='/Users/furne/.local/start/nvim/lazy'
-let g:netrw_dirhist_1='/Users/furne/nvim-snapshot'
+let g:netrw_dirhistcnt =6
+let g:netrw_dirhist_6='/Users/furne/nvim-snapshot'
+let g:netrw_dirhist_5='/Users/furne/.config/nvim'
+let g:netrw_dirhist_4='/Users/furne/.config/nvim/test_python'
+let g:netrw_dirhist_3='/Users/furne/.config/nvim'
+let g:netrw_dirhist_2='/Users/furne/nvim-snapshot'
+let g:netrw_dirhist_1='/Users/furne/.config'

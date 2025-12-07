@@ -7357,10 +7357,27 @@
       "LSP"
     ],
     "source": {
-      "id": "pkg:golang/github.com/hyprland-community/hyprls@v0.11.0#cmd/hyprls"
+      "id": "pkg:github/hyprland-community/hyprls@v0.11.0",
+      "asset": [
+        {
+          "target": "darwin_arm64",
+          "file": "hyprls-macos",
+          "bin": "hyprls-macos"
+        },
+        {
+          "target": "win_x64",
+          "file": "hyprls.exe",
+          "bin": "hyprls.exe"
+        },
+        {
+          "target": "linux_x64_gnu",
+          "file": "hyprls",
+          "bin": "hyprls"
+        }
+      ]
     },
     "bin": {
-      "hyprls": "golang:hyprls"
+      "hyprls": "{{source.asset.bin}}"
     },
     "neovim": {
       "lspconfig": "hyprls"
@@ -9763,7 +9780,7 @@
       "LSP"
     ],
     "source": {
-      "id": "pkg:github/digama0/mm0@a27ce115a90734047a3ff82f5c175eb360a8bd6b",
+      "id": "pkg:github/digama0/mm0@a5f7c68456ffef13c1aba2dde55e740d275ec7f0",
       "build": [
         {
           "target": "unix",
@@ -9845,6 +9862,30 @@
     },
     "neovim": {
       "lspconfig": "millet"
+    }
+  },
+  {
+    "name": "miss_hit",
+    "description": "Free and open source code quality tools for MATLAB and Octave.",
+    "homepage": "https://misshit.org",
+    "licenses": [
+      "AGPL-3.0-or-later",
+      "GPL-3.0-or-later"
+    ],
+    "languages": [
+      "Matlab",
+      "Octave"
+    ],
+    "categories": [
+      "Formatter",
+      "Linter"
+    ],
+    "source": {
+      "id": "pkg:pypi/miss-hit@0.9.44"
+    },
+    "bin": {
+      "mh_style": "pypi:mh_style",
+      "mh_lint": "pypi:mh_lint"
     }
   },
   {
@@ -12158,7 +12199,7 @@
       "LSP"
     ],
     "source": {
-      "id": "pkg:cargo/protols@0.13.0"
+      "id": "pkg:cargo/protols@0.13.1"
     },
     "bin": {
       "protols": "cargo:protols"
@@ -14894,7 +14935,7 @@
       "LSP"
     ],
     "source": {
-      "id": "pkg:github/ethereum/solidity@v0.8.30",
+      "id": "pkg:github/ethereum/solidity@v0.8.31",
       "asset": [
         {
           "target": [
@@ -16345,7 +16386,7 @@
       "Runtime"
     ],
     "source": {
-      "id": "pkg:generic/hashicorp/terraform@v1.14.0",
+      "id": "pkg:generic/hashicorp/terraform@v1.14.1",
       "download": [
         {
           "target": "darwin_arm64",
@@ -17051,7 +17092,7 @@
       "Linter"
     ],
     "source": {
-      "id": "pkg:github/aquasecurity/trivy@v0.67.2",
+      "id": "pkg:github/aquasecurity/trivy@v0.68.1",
       "asset": [
         {
           "target": "darwin_x64",
@@ -17361,7 +17402,7 @@
       "LSP"
     ],
     "source": {
-      "id": "pkg:pypi/ty@0.0.1a29"
+      "id": "pkg:pypi/ty@0.0.1a30"
     },
     "bin": {
       "ty": "pypi:ty"
